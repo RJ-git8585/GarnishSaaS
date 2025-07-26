@@ -48,7 +48,8 @@ INSTALLED_APPS = [
     'master_app',
     'company_app',
     'garnish_processing_app',
-    'rest_framework',  # DRF for building APIs
+    'employee',
+    'rest_framework', 
 
 ]
 
@@ -71,15 +72,12 @@ TEMPLATES = [
         'DIRS': [os.path.join(BASE_DIR,'resources')],
         'APP_DIRS': True,
         'OPTIONS': {
-            'context_processors': [
-                'django.template.context_processors.debug',
-                'django.template.context_processors.request',
-                'django.contrib.auth.context_processors.auth',
-                'django.contrib.messages.context_processors.messages',
-
-                # Add your custom context processor here
-                'master_app.context_processors.all_context_data',
-            ],
+    'context_processors': [
+        'django.template.context_processors.debug',
+        'django.template.context_processors.request',
+        'django.contrib.auth.context_processors.auth',
+        'django.contrib.messages.context_processors.messages',
+    ],
         },
     },
 ]
@@ -91,22 +89,15 @@ WSGI_APPLICATION = 'projectapp.wsgi.application'
 # https://docs.djangoproject.com/en/4.2/ref/settings/#databases
 
 DATABASES = {
-    'default': {
-         'ENGINE': 'django.db.backends.mysql',  
-         'NAME': 'projectapp_pydb',  
-         'USER': 'root',  
-         'PASSWORD': '',  
-         'HOST': '127.0.0.1',  
-         'PORT': '3306',  
-         'OPTIONS': {  
-             'init_command': "SET sql_mode='STRICT_TRANS_TABLES'"  
-         }  
+        'default': {
+            'ENGINE': 'django.db.backends.mysql',
+            'NAME': 'projectapp_pydb',  
+            'USER': 'root',            
+            'PASSWORD': '',              
+            'HOST': '127.0.0.1',          
+            'PORT': '3306',              
+        }
     }
-    # 'default': {
-    #     'ENGINE': 'django.db.backends.sqlite3',
-    #     'NAME': BASE_DIR / 'db.sqlite3',
-    # }
-}
 
 
 # Password validation

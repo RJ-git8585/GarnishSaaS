@@ -3,7 +3,6 @@ from django.core.mail import BadHeaderError, send_mail
 from django.core.mail import EmailMultiAlternatives
 from django.template.loader import render_to_string
 from django.utils.html import strip_tags
-from .models import *
 from django.db import connection
 from django.contrib import messages
 from django.shortcuts import redirect
