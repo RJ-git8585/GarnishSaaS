@@ -2,7 +2,7 @@ from rest_framework.views import APIView
 from rest_framework import status
 from django.http import JsonResponse, HttpResponse
 from openpyxl import Workbook
-from processor.garnishment_library.utility_class import ResponseHelper
+from garnish_processing_app.garnishment_library.utility_class import ResponseHelper
 from rest_framework.parsers import MultiPartParser, FormParser
 from drf_yasg import openapi
 from drf_yasg.utils import swagger_auto_schema

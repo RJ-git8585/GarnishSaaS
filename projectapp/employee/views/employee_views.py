@@ -1,7 +1,7 @@
 from rest_framework import status
 from django.http import JsonResponse, HttpResponse
 from openpyxl import Workbook
-from processor.garnishment_library.utility_class import ResponseHelper
+from garnish_processing_app.garnishment_library.utility_class import ResponseHelper
 from rest_framework.parsers import MultiPartParser, FormParser
 from drf_yasg import openapi
 from drf_yasg.utils import swagger_auto_schema
@@ -12,7 +12,7 @@ import csv
 from rest_framework.response import Response
 from rest_framework.views import APIView
 from employee.models import employee_detail, garnishment_order
-from processor.models import garnishment_fees
+from garnish_processing_app.models import garnishment_fees
 from ..serializers import EmployeeDetailsSerializer
 from datetime import datetime
 from employee.constants import (

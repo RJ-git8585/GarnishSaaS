@@ -4,7 +4,7 @@ from django.views.decorators.csrf import csrf_exempt
 from ..models import Employer_Profile
 from drf_yasg import openapi
 from drf_yasg.utils import swagger_auto_schema
-from processor.garnishment_library.utility_class import ResponseHelper
+from garnish_processing_app.garnishment_library.utility_class import ResponseHelper
 from rest_framework.response import Response
 from rest_framework.generics import RetrieveUpdateAPIView
 from ..serializers import EmployerProfileSerializer
